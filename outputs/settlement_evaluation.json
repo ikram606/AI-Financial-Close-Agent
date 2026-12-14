@@ -1,0 +1,27 @@
+{
+    "evaluation_date": "2026-12-14T03:22:51.129260+00:00",
+    "dataset": "RecBench Small",
+    "evaluation_scope": "settlement_line_payout_pairs",
+    "metrics": {
+        "tp": 1012145,
+        "fp": 0,
+        "fn": 74,
+        "precision": 1.0,
+        "recall": 0.9999268932908788,
+        "f1_score": 0.9999634453092427
+    },
+    "methods": {
+        "DIRECT_REFERENCE": {
+            "total_predictions": 1008577,
+            "correct_predictions": 1008577,
+            "incorrect_predictions": 0,
+            "precision": 1.0
+        },
+        "SUBSET_SUM": {
+            "total_predictions": 3568,
+            "correct_predictions": 3568,
+            "incorrect_predictions": 0,
+            "precision": 1.0
+        }
+    }
+}

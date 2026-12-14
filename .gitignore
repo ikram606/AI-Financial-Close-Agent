@@ -1,0 +1,28 @@
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Datasets
+data/sources/
+data/raw/
+data/processed/
+*.parquet
+
+# IDE and temporary files
+.vscode/
+.cursor/
+Untitled
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db

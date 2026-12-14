@@ -1,0 +1,61 @@
+{
+    "evaluation_date": "2026-12-14T03:23:06.347461+00:00",
+    "dataset": "RecBench Small",
+    "evaluation_scope": "exact_duplicate_group_membership",
+    "duplicate_metrics": {
+        "tp": 2736,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0
+    },
+    "total_alerts": 70224,
+    "anomaly_distribution": [
+        {
+            "anomaly_type": "DUPLICATE_SETTLEMENT",
+            "severity": "HIGH",
+            "total": 2736
+        },
+        {
+            "anomaly_type": "LEDGER_AMBIGUOUS",
+            "severity": "HIGH",
+            "total": 5372
+        },
+        {
+            "anomaly_type": "LEDGER_UNMATCHED",
+            "severity": "HIGH",
+            "total": 9135
+        },
+        {
+            "anomaly_type": "MISSING_LEDGER_REFERENCE",
+            "severity": "LOW",
+            "total": 36782
+        },
+        {
+            "anomaly_type": "MISSING_LEDGER_REFERENCE",
+            "severity": "MEDIUM",
+            "total": 6998
+        },
+        {
+            "anomaly_type": "MISSING_PAYOUT_REFERENCE",
+            "severity": "LOW",
+            "total": 3568
+        },
+        {
+            "anomaly_type": "MISSING_PAYOUT_REFERENCE",
+            "severity": "MEDIUM",
+            "total": 2810
+        },
+        {
+            "anomaly_type": "RECONSTRUCTION_ISSUE",
+            "severity": "HIGH",
+            "total": 13
+        },
+        {
+            "anomaly_type": "SETTLEMENT_UNMATCHED",
+            "severity": "HIGH",
+            "total": 2810
+        }
+    ]
+}

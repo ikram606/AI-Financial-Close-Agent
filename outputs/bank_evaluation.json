@@ -1,0 +1,27 @@
+{
+    "evaluation_date": "2026-12-14T03:22:44.829745+00:00",
+    "dataset": "RecBench Small",
+    "evaluation_scope": "matchable_payout_bank_pairs",
+    "metrics": {
+        "tp": 73955,
+        "fp": 0,
+        "fn": 1022,
+        "precision": 1.0,
+        "recall": 0.9863691532069835,
+        "f1_score": 0.99313780785862
+    },
+    "methods": {
+        "AMOUNT_DATE_PROCESSOR": {
+            "total_predictions": 6515,
+            "correct_predictions": 6515,
+            "incorrect_predictions": 0,
+            "precision": 1.0
+        },
+        "EXACT": {
+            "total_predictions": 67440,
+            "correct_predictions": 67440,
+            "incorrect_predictions": 0,
+            "precision": 1.0
+        }
+    }
+}
